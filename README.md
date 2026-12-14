@@ -9,7 +9,6 @@ Computer Engineering student at Tecnológico de Costa Rica. I build software tha
 
 - **TEC Academic Calendar System:** Next.js + PostgreSQL, 800+ automated tests, 99% logic coverage
 - **ControlPagos:** payments system for a small business, in production
-- **NOVAX:** compiler (lexer, parser and code generator) in Java
 - **Mission Simulator:** 3rd place, NASA Space Apps Challenge 2026 (team LaPeace)
 
 **Coursework:** backend APIs with MongoDB, Elasticsearch and MariaDB · NLP extractor with spaCy · performance testing with Gatling, Prometheus and Grafana in CI
