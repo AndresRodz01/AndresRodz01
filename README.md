@@ -15,4 +15,4 @@ Computer Engineering student at Tecnológico de Costa Rica. I build software tha
 
 Student-athlete. Open to software development and QA internships.
 
-[LinkedIn](https://www.linkedin.com/in/andres-rodr%C3%ADguez-acosta)
+[LinkedIn](https://www.linkedin.com/in/andres-rodriguez-acosta)
